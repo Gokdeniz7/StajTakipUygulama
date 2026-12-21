@@ -1,0 +1,5 @@
+Staj Takip Uygulamasi (WinForms + SQL Server)
+- Arayuz: FrmAna (Stajlar, Yeni Basvuru, Rapor ve Log)
+- Veri erisimi: Data/Db.cs (Microsoft.Data.SqlClient, App.config -> StajTakipDb)
+- SQL kurulum dosyasi: StajTakipDB_Kurulum.sql
+Not: Bu bilgisayarda SQL Server kurulumu hata verdigi icin derleme alindi SQL Server 2022 Express (SQLEXPRESS) üzerinde canlı test edildi ve ekran görüntüleri eklendi.
